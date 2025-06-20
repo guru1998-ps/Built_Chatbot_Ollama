@@ -47,7 +47,7 @@ max_tokens = st.sidebar.slider("Max Tokens", min_value=1, max_value=1024, value=
 
 st.write("Please ask your question:")
 user_input = st.text_input("Enter your prompt")
-
+# add api key
 if user_input and api_key:
     try:
         response = generated_response(user_input, api_key, model_name, temperature, max_tokens)
